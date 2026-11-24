@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-10-01"
+lastupdated: "2026-11-24"
 
 keywords: event notifications, event notification, notifications, email, custom domain, best practices
 
@@ -44,12 +44,12 @@ With the implementation of DMARC in addition to DKIM and SPF, your email message
 
 {{site.data.keyword.en_short}} uses the following shared IPs to send emails.
 ```
-52.118.150.126
-158.176.0.148
-158.177.13.167
-149.81.215.46
-52.118.254.206
-52.118.98.90
+149.81.156.38
+161.156.169.71
+149.81.12.122
+52.118.204.209
+67.18.99.231
+52.118.147.169
 ```
 - **How Shared IP Address Works**:
     - In this service, a single IP address is designated for sending emails on behalf of multiple domains. This shared IP address is authenticated using SPF, which allows it to be used to send emails to all users of the {{site.data.keyword.en_short}} service.
