@@ -2,11 +2,15 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-09-09"
+lastupdated: "2026-12-01"
 
 keywords: event-notifications, event notifications, destinations, Huawei
 
 subcollection: event-notifications
+
+content-type: tutorial
+account-plan: standard
+completion-time: 15m
 
 ---
 
@@ -14,6 +18,8 @@ subcollection: event-notifications
 
 # Creating push notifications to Huawei using {{site.data.keyword.en_short}}
 {: #en-push-huawei}
+{: toc-content-type="tutorial"}
+{: toc-completion-time="15m"}
 
 {{site.data.keyword.en_short}} provides a push notification service for sending transactional and informational event notifications to Huawei mobile devices.
 {: shortdesc}

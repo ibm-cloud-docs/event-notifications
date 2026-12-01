@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-01"
 
 keywords: event-notifications, event notifications, about event notifications
 
@@ -52,6 +52,7 @@ Route a single event notification to many destinations with just a few clicks. S
 {: #en-features-governance}
 
 {{site.data.keyword.en_short}} user and notification activity can be tracked through {{site.data.keyword.cloudaccesstraillong_notm}} and {{site.data.keyword.logs_full_notm}} so you can find out what happened and when.
+
 
 
 ## Concepts
@@ -162,6 +163,9 @@ A group of 160 characters within an SMS text message. A single message can conta
 {: #en-sms-unit}
 
 A pricing unit for SMS text messages.
+
+
+
 
 ## {{site.data.keyword.en_short}} relationship model
 {: #en-relation}

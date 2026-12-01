@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-09-09"
+lastupdated: "2026-12-01"
 
 keywords: event notifications, Resource lifecycle events
 
@@ -80,7 +80,7 @@ Some examples of resource lifecycle events are:
 
 {{site.data.keyword.cloud_notm}} Resource lifecycle events is a pre-defined source which publishes resource lifecycle events from {{site.data.keyword.cloud_notm}}. {{site.data.keyword.cloud_notm}} Resource lifecycle events is *Disabled* by default. You can go to the **Sources** page and enable it by using the toggle switch.
 
-After enabling the source, you can publish the lifecycle events to the [Topic](/docs/event-notifications?topic=event-notifications-en-about#en-topics) of your choice.
+
 
 To learn more about working with **Topics**, see [Creating an {{site.data.keyword.en_short}} topic](/docs/event-notifications?topic=event-notifications-en-create-en-topic).
 

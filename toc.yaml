@@ -57,6 +57,7 @@ toc:
               - en-destination-email-custom-domain.md
               - en-destination-email-custom-domain-status.md
               - en-destination-email-custom-domain-opt-out.md
+              - en-dedicated-ip.md
               - en-email-recipient-limit-increase.md
               - en-email-sender-questionnaire.md
           - topicgroup:
@@ -146,6 +147,8 @@ toc:
             navtitle: High availability
           - topic: en-bc-dr.md
             navtitle: Disaster recovery
+      - topic: service-dependency.md
+        navtitle: Service dependency map
       - topicgroup:
           label: API Reference
           links:

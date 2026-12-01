@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-01"
 
 keywords: sendgrid migration, email migration, smtp migration, event notifications migration
 
@@ -167,7 +167,8 @@ Authorization typically takes 24-48 hours.
 
 2. Click **Verify**.
 
-3. Copy the SPF and DKIM TXT values displayed in the UI.
+3. Copy the SPF and DKIM TXT values displayed in the UI. 
+
 
 4. Add the TXT records through your DNS provider.
 

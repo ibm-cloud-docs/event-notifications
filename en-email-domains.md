@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-01"
 
 keywords: event-notifications, event notifications, email domain, domain verification, SPF, DKIM, email services
 
@@ -70,9 +70,12 @@ SPF and DKIM are verified at the domain level and apply to all email destination
     * Ensure that the domain already exists as an A record in the DNS records.
     * Go to your DNS hosting provider for the domain name configured.
     * Create a new TXT record with your domain name registrar with the name and value provided in the configuration screen for SPF.
+    
 2. Create DomainKeys Identified Mail (DKIM), which allows an organization to take responsibility for transmitting a message by signing it. DKIM allows the receiver to verify that an email that claims to come from a specific domain was authorized by the owner of that domain.
     * Go to your DNS hosting provider for the domain name configured.
     * Create a new TXT record with your domain name registrar with the name and value provided in the configuration screen for DKIM.
+
+
 
 ### Requesting SMTP authorization
 {: #en-email-domains-verify-smtp-auth}
