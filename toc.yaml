@@ -87,7 +87,7 @@ toc:
           - en-test-destination.md
       - en-cfe-integrations.md
       - topicgroup:
-          label: SMTP configurations
+          label: Email services
           topics:
           - en-email-domains.md
           - en-smtp-configurations.md

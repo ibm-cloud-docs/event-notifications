@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: event-notifications, event notifications, about event notifications, destinations, email,  sandbox, testing
 
@@ -13,9 +13,8 @@ subcollection: event-notifications
 # {{site.data.keyword.cloud_notm}} Email Service with Custom domain
 {: #en-destinations-custom-email}
 
-You can create a custom email destination from either **Destinations** or **SMTP configurations** in the left navigation to send email from your own domain. When you create a custom email destination, you can choose sandbox mode for testing or production mode with a verified domain.
+You can create a custom email destination from either **Destinations** or **Email services** in the left navigation to send email from your own domain. When you create a custom email destination, you can choose sandbox mode for testing or production mode with a verified domain.
 {: shortdesc}
-
 
 Custom email destinations are not supported on the Lite plan. To know more about the plans and destinations available, see [Pricing plans](/docs/event-notifications?topic=event-notifications-en-new-pricing).
 {: note}

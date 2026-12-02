@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 
 keywords: event-notification, event notification, faqs, Frequently Asked Questions, question, billing, service, invalid devices, device deletion, database
@@ -187,7 +187,7 @@ If you attempt to send an attachment with a blocked extension, the request is re
 {: #faq-en-domain-reuse}
 {: faq}
 
-Yes. In the **SMTP configurations** section of your instance, you register a domain once and reuse it across any number of custom email destinations and SMTP configurations. SPF and DKIM records are set up once at the domain level, so you do not need to verify the same domain again for each new configuration. For more information, see [Managing email services](/docs/event-notifications?topic=event-notifications-en-email-domains).
+Yes. In the  **Email services** section of your instance, you register a domain once and reuse it across any number of custom email destinations and SMTP configurations. SPF and DKIM records are set up once at the domain level, so you do not need to verify the same domain again for each new configuration. For more information, see [Managing email services](/docs/event-notifications?topic=event-notifications-en-email-domains).
 
 ## Why can't I delete my email domain?
 {: #faq-en-domain-delete-blocked}
