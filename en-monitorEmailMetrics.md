@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: event-notifications, metrics for email notifications, monitor metrics, email services, delivery metrics, unique clicks, deliverability
 
@@ -23,7 +23,7 @@ In {{site.data.keyword.en_full}}, you can track metrics for email notifications 
 
 To monitor metrics for email notifications that are sent through the API or SMTP, complete the following steps.
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations**.
+1. In your {{site.data.keyword.en_short}} instance, click **Email services**.
 2. Click the **Metrics** tab.
 3. In the **Dashboard settings** section, select a time interval and, optionally, filters. For more information, see [Setting the time interval and filters](#en-metrics-dashboard-settings).
 4. Review the data in each section of the page, in the following order.

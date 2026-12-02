@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: sendgrid migration, email migration, smtp migration, event notifications migration
 
@@ -114,7 +114,7 @@ Follow these steps if you are migrating from SendGrid SMTP to {{site.data.keywor
 {: #sendgrid-migration-smtp-add}
 {: step}
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Configure email**, and select the **SMTP** tab.
+1. In your {{site.data.keyword.en_short}} instance, click  **Email services** > **Configure email**, and select the **SMTP** tab.
 
 2. Click **Add**.
 
@@ -167,7 +167,8 @@ Authorization typically takes 24-48 hours.
 
 2. Click **Verify**.
 
-3. Copy the SPF and DKIM TXT values displayed in the UI.
+3. Copy the SPF and DKIM TXT values displayed in the UI. 
+
 
 4. Add the TXT records through your DNS provider.
 
@@ -282,7 +283,7 @@ For detailed SDK documentation, see the [API documentation](/docs/apis/event-not
 {: #sendgrid-migration-api-destination}
 {: step}
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Configure email**, and select the **API** tab.
+1. In your {{site.data.keyword.en_short}} instance, click  **Email services** > **Configure email**, and select the **API** tab.
 
 2. Click **Create API**.
 
@@ -391,7 +392,7 @@ Follow these steps to request approval for the opt out feature.
 
 {{site.data.keyword.en_short}} provides metrics to track email delivery and bounce rates.
 
-1. Click **SMTP configurations** > **Metrics** in the navigation.
+1. Click  **Email services** > **Metrics** in the navigation.
 
 2. In the **Dashboard settings** section, select a time interval. To view only one delivery method, click **View filters** and set **Delivery method** to **API** or **SMTP**.
 

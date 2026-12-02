@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: event-notifications, event notifications, about event notifications, destinations, email
 
@@ -35,10 +35,10 @@ When you create a new {{site.data.keyword.en_short}} instance, a pre-configured 
 To send your own email content or send emails from your own domain, click **Add destinations** and select the `Custom Email` destination. Follow [the detailed steps](/docs/event-notifications?topic=event-notifications-en-destinations-custom-email) to get started with the custom domain email destination.
 
 
-## SMTP configurations
+## Email services
 {: #en-destinations-email-services}
 
-You can also configure email from the **SMTP configurations** section of your {{site.data.keyword.en_short}} instance, which brings together domain verification, email setup, and delivery metrics to send email from a custom domain:
+You can also configure email from the **Email services** section of your {{site.data.keyword.en_short}} instance, which brings together domain verification, email setup, and delivery metrics to send email from a custom domain:
 
 **Domains**
 :   Register and verify the domains that you use to send email. You can set up Sender Policy Framework (SPF) and DomainKeys Identified Mail (DKIM) once for a domain and reuse it across custom email destinations and SMTP configurations. For more information, see [Managing email services](/docs/event-notifications?topic=event-notifications-en-email-domains).

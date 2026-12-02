@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: event-notifications, event notifications, custom domain email, API, email, sandbox, production, configure email
 
@@ -13,7 +13,7 @@ subcollection: event-notifications
 # Configuring custom domain email
 {: #en-destinations-custom-email-api}
 
-Use the **API** tab in **SMTP configurations** > **Configure email** to set up custom domain email for the {{site.data.keyword.en_short}} API. The **Create API Email** flow sets up a custom domain email destination, a subscription, and an automatically created default topic and API source in two steps.
+Use the **API** tab in **Email services** > **Configure email** to set up custom domain email for the {{site.data.keyword.en_short}} API. The **Create API Email** flow sets up a custom domain email destination, a subscription, and an automatically created default topic and API source in two steps.
 {: shortdesc}
 
 Each {{site.data.keyword.en_short}} instance supports only one Sandbox configuration.
@@ -27,7 +27,7 @@ Custom domain email is available only for Standard plan instances.
 ## Selecting a domain
 {: #en-destinations-custom-email-api-domain}
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Configure email**, and select the **API** tab.
+1. In your {{site.data.keyword.en_short}} instance, click **Email services** > **Configure email**, and select the **API** tab.
 2. Click **Create API**.
 3. Enter a **Name** and **Description**. These values are used as the subscription name and description.
 4. Under **Configuration type**, select **Sandbox** or **Production**.
@@ -70,7 +70,7 @@ After you complete testing in sandbox mode and are ready to send notifications t
 
 To upgrade from sandbox to production:
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Configure email**, and select the **API** tab.
+1. In your {{site.data.keyword.en_short}} instance, click **Email services** > **Configure email**, and select the **API** tab.
 2. Locate your sandbox configuration in the configurations list.
 3. Click the overflow menu (⋮) for the configuration, and select **Upgrade**. Alternatively, select **Edit** and change **Configuration type** to **Production**.
 4. Under **Verified domain**, select a verified domain from the list. If your domain is not yet verified, complete domain verification first. For more information, see [Verifying an email domain](/docs/event-notifications?topic=event-notifications-en-email-domains#en-email-domains-verify).

@@ -2,11 +2,15 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-10-10"
+lastupdated: "2026-12-01"
 
 keywords: event-notifications, event notifications, about event notifications, destinations, push
 
 subcollection: event-notifications
+
+content-type: tutorial
+account-plan: standard
+completion-time: 15m
 
 ---
 
@@ -14,14 +18,11 @@ subcollection: event-notifications
 
 # Creating and sending push notifications to Firefox web by using {{site.data.keyword.en_short}}
 {: #en-push-firefox}
+{: toc-content-type="tutorial"}
+{: toc-completion-time="15m"}
 
 Create an {{site.data.keyword.en_short}} service, add a push destination for Firefox, and send messages to Firefox web devices.
 {: shortdesc}
-
-## What is {{site.data.keyword.en_short}}?
-{: #en-what-is-ff}
-
-{{site.data.keyword.en_short}} is an event notification routing service that notifies you of critical events that occur in your {{site.data.keyword.cloud_notm}} account or triggers automated actions by using webhooks. You can filter and route event notifications from {{site.data.keyword.cloud_notm}} services like {{site.data.keyword.prf_hubshort}}, to email, SMS, push notifications, and webhooks.
 
 ## How do clients use Firefox web push notifications?
 {: #en-how-clients-send-ff}

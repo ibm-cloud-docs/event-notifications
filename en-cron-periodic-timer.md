@@ -2,17 +2,23 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-09-09"
+lastupdated: "2026-12-01"
 
 keywords: event-notifications, event notifications, about event notifications, cron scheduler, topics, sources
 
 subcollection: event-notifications
+
+content-type: tutorial
+account-plan: standard
+completion-time: 10m
 
 ---
 {{site.data.keyword.attribute-definition-list}}
 
 # Periodic timer
 {: #en-cron-periodic-timer}
+{: toc-content-type="tutorial"}
+{: toc-completion-time="10m"}
 
 The periodic timer is an event scheduler in the {{site.data.keyword.cloud_notm}} {{site.data.keyword.en_short}} service that generates events periodically based on cron expressions. Periodic event scheduling is important in large-scale applications where the client cannot maintain the periodic timer. Therefore, rather than relying on the client to schedule events, {{site.data.keyword.en_short}} manages the scheduling of events based on a period that you define.
 

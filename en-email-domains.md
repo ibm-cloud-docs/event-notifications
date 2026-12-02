@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-02"
 
 keywords: event-notifications, event notifications, email domain, domain verification, SPF, DKIM, email services
 
@@ -29,7 +29,7 @@ Email domains are only available for Standard plan instances.
 ## Viewing your domains
 {: #en-email-domains-view}
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations**.
+1. In your {{site.data.keyword.en_short}} instance, click **Email services**.
 2. Click the **Domains** tab.
 
 The table lists each domain with its description, the **Domain status**, and the **{{site.data.keyword.en_short}} authorization status**.
@@ -40,7 +40,7 @@ The table lists each domain with its description, the **Domain status**, and the
 A domain name is unique within an instance. If the domain already exists on the instance, you cannot create it again.
 {: restriction}
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Domains**.
+1. In your {{site.data.keyword.en_short}} instance, click **Email services** > **Domains**.
 2. Click **Add**.
 3. In the **Add new domain** panel, enter the **Domain name**. The domain name must be a fully qualified domain name that meets the following requirements:
    - Use only lowercase alphanumeric characters and hyphens (`-`).
@@ -70,9 +70,12 @@ SPF and DKIM are verified at the domain level and apply to all email destination
     * Ensure that the domain already exists as an A record in the DNS records.
     * Go to your DNS hosting provider for the domain name configured.
     * Create a new TXT record with your domain name registrar with the name and value provided in the configuration screen for SPF.
+    
 2. Create DomainKeys Identified Mail (DKIM), which allows an organization to take responsibility for transmitting a message by signing it. DKIM allows the receiver to verify that an email that claims to come from a specific domain was authorized by the owner of that domain.
     * Go to your DNS hosting provider for the domain name configured.
     * Create a new TXT record with your domain name registrar with the name and value provided in the configuration screen for DKIM.
+
+
 
 ### Requesting SMTP authorization
 {: #en-email-domains-verify-smtp-auth}
@@ -93,7 +96,7 @@ After completing the questionnaire, request enablement of the SMTP interface ver
 ### Running verification
 {: #en-email-domains-verify-run}
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Domains**.
+1. In your {{site.data.keyword.en_short}} instance, click  **Email services** > **Domains**.
 2. Click the **Actions** icon (⋯) for the domain, and select **Verify**.
 3. In the **SPF** section, check the **Name** and **Value**. Click **Download** to get a TXT record with SPF name and value that can be used in your DNS hosting provider.
 4. In the **DKIM** section, check the **Name** and **Value**. Click **Download** to get a TXT record with DKIM name and value that can be used in your DNS hosting provider.
@@ -121,7 +124,7 @@ Review these common verification issues:
 
 After a domain is created, you cannot change the domain name, because the SPF and DKIM records are specific to that name. You can update only the description.
 
-1. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Domains**.
+1. In your {{site.data.keyword.en_short}} instance, click  **Email services** > **Domains**.
 2. Click the **Actions** icon (⋯) for the domain, and select **Edit**.
 3. In the **Edit domain details** panel, update the **Description** and save your changes.
 
@@ -132,7 +135,7 @@ You cannot delete a domain that is still used by a custom email destination or a
 {: important}
 
 1. Remove or reconfigure all custom email destinations and SMTP configurations that use the domain.
-2. In your {{site.data.keyword.en_short}} instance, click **SMTP configurations** > **Domains**.
+2. In your {{site.data.keyword.en_short}} instance, click **Email services** > **Domains**.
 3. Click the **Actions** icon (⋯) for the domain, and select **Delete**.
 4. In the **Delete domain** dialog, enter the domain name to confirm the deletion.
 5. Click **Delete**.
@@ -143,8 +146,8 @@ You cannot delete a domain that is still used by a custom email destination or a
 
 After you add a domain, you can use it to configure email:
 
-- To configure email over SMTP, click **SMTP configurations** > **Configure email** > **SMTP**. The {{site.data.keyword.en_short}} authorization status is required for SMTP. If you have not requested SMTP authorization, see [Requesting SMTP authorization](#en-email-domains-verify-smtp-auth). To create an SMTP configuration and generate credentials, see [Using the {{site.data.keyword.en_short}} SMTP interface](/docs/event-notifications?topic=event-notifications-en-smtp-configurations).
-- To configure email over the API (custom domain email), click **SMTP configurations** > **Configure email** > **API**. For the full steps, including how to request the opt-out capability, see [Configuring custom domain email](/docs/event-notifications?topic=event-notifications-en-destinations-custom-email-api).
+- To configure email over SMTP, click  **Email services** > **Configure email** > **SMTP**. The {{site.data.keyword.en_short}} authorization status is required for SMTP. If you have not requested SMTP authorization, see [Requesting SMTP authorization](#en-email-domains-verify-smtp-auth). To create an SMTP configuration and generate credentials, see [Using the {{site.data.keyword.en_short}} SMTP interface](/docs/event-notifications?topic=event-notifications-en-smtp-configurations).
+- To configure email over the API (custom domain email), click  **Email services** > **Configure email** > **API**. For the full steps, including how to request the opt-out capability, see [Configuring custom domain email](/docs/event-notifications?topic=event-notifications-en-destinations-custom-email-api).
 - You can also create a custom email destination from the **Destinations** page.
 
 For more information, see [{{site.data.keyword.cloud_notm}} Email Service with Custom domain](/docs/event-notifications?topic=event-notifications-en-destinations-custom-email) and [Using the {{site.data.keyword.en_short}} SMTP interface](/docs/event-notifications?topic=event-notifications-en-smtp-configurations).
